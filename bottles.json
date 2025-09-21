@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "brand": "Aquafina",
+    "capacity": "500ml",
+    "material": "Plastic",
+    "color": "Transparent",
+    "weight": 520,
+    "lifespan": 1,
+    "suitableFor": ["Cold"],
+    "price": 20,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Aquafina_Bottle.jpg"
+  },
+  {
+    "id": 2,
+    "brand": "Kinley",
+    "capacity": "1L",
+    "material": "Plastic",
+    "color": "Blue",
+    "weight": 1050,
+    "lifespan": 1,
+    "suitableFor": ["Cold"],
+    "price": 35,
+    "image": "https://5.imimg.com/data5/SELLER/Default/2021/8/YV/NR/NK/22626113/kinley-1l.jpg"
+  },
+  {
+    "id": 3,
+    "brand": "Nestlé Pure Life",
+    "capacity": "750ml",
+    "material": "Plastic",
+    "color": "White",
+    "weight": 770,
+    "lifespan": 1,
+    "suitableFor": ["Cold"],
+    "price": 30,
+    "image": "https://www.nestlepurelife.com/sites/default/files/2020-04/750ml.png"
+  },
+  {
+    "id": 4,
+    "brand": "S'well",
+    "capacity": "600ml",
+    "material": "Stainless Steel",
+    "color": "Matte Black",
+    "weight": 800,
+    "lifespan": 5,
+    "suitableFor": ["Hot", "Cold"],
+    "price": 1200,
+    "image": "https://cdn.shopify.com/s/files/1/0275/2529/products/swell-black.jpg"
+  },
+  {
+    "id": 5,
+    "brand": "Hydro Flask",
+    "capacity": "1L",
+    "material": "Stainless Steel",
+    "color": "Sky Blue",
+    "weight": 1200,
+    "lifespan": 7,
+    "suitableFor": ["Hot", "Cold"],
+    "price": 2500,
+    "image": "https://www.hydroflask.com/on/demandware.static/-/Sites-hydroflask-master-catalog/default/dw12345/hydro-flask-32-oz.jpg"
+  }
+]
